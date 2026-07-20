@@ -107,7 +107,7 @@ export function Hero() {
           initial={{ opacity: 0, scale: 0.9, rotate: -2 }}
           animate={{ opacity: 1, scale: 1, rotate: 0 }}
           transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1], delay: 0.2 }}
-          className="hidden lg:block w-80 xl:w-96 shrink-0 pointer-events-auto relative group"
+          className="w-64 sm:w-72 md:w-80 xl:w-96 shrink-0 pointer-events-auto relative group"
         >
           {/* Subtle glow behind the card */}
           <div className="absolute -inset-1 bg-gradient-to-tr from-orange-accent/20 to-transparent rounded-2xl blur-xl group-hover:blur-2xl transition-all duration-500 opacity-50" />
