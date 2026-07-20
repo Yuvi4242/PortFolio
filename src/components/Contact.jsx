@@ -137,8 +137,18 @@ export function Contact() {
                 <GithubIcon size={16} /> GitHub
               </Button>
               <Button 
-                href="/YuvrajSingh_CSE_GLAU.pdf"
-                download="YuvrajSingh_CSE_GLAU.pdf"
+                href="https://leetcode.com/u/yuvraj_42_/" 
+                target="_blank"
+                rel="noopener noreferrer"
+                variant="secondary"
+                className="gap-2"
+              >
+                <LeetcodeIcon size={16} /> LeetCode
+              </Button>
+              <Button 
+                href="https://drive.google.com/file/d/1bGhiDzPv4wK7QvYv5fk1qiJzbeabte1D/view?usp=drivesdk"
+                target="_blank"
+                rel="noopener noreferrer"
                 variant="secondary"
                 className="gap-2"
               >
@@ -311,6 +321,8 @@ export function Contact() {
             <a href="https://github.com/yuvi4242" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">GitHub</a>
             <span>•</span>
             <a href="https://www.linkedin.com/in/yuvi42/" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">LinkedIn</a>
+            <span>•</span>
+            <a href="https://leetcode.com/u/yuvraj_42_/" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">LeetCode</a>
           </div>
 
           <div className="text-xs text-muted font-mono flex flex-col md:items-end gap-1">

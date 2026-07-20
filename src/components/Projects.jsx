@@ -25,7 +25,7 @@ const projects = [
     ],
     tech: ['React.js', 'Node.js', 'Express.js', 'MongoDB'],
     github: 'https://github.com/yuvi4242/re-gadgets',
-    live: '',
+    live: 'https://re-gadgets.vercel.app/',
     architecture: 'regadget'
   },
   {
@@ -44,8 +44,46 @@ const projects = [
     ],
     tech: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'JWT', 'Resend API'],
     github: 'https://github.com/yuvi4242/resume-builder',
-    live: '',
+    live: 'https://ai-powered-resume-builder-wine.vercel.app/',
     architecture: 'careercraft'
+  },
+  {
+    id: 'matiks',
+    title: 'Matiks_Score',
+    tagline: 'Animated Score Reveal UI',
+    status: 'Verified',
+    shortDesc: 'A production-quality animated post-game result screen built using React Native and Reanimated 3 with smooth, high-performance animations.',
+    problem: 'Creating engaging and fluid post-game result screens with complex synchronized animations is often challenging in mobile development.',
+    solution: 'Implemented a staged animation sequence using Reanimated shared values, featuring an overshoot score counter, bouncing combo badge, and shimmering interactive buttons.',
+    features: [
+      'Smooth score counter with overshoot and spring settle effect',
+      'Combo streak badge with bounce entry and continuous flame pulse',
+      'Delayed slide-up rank reveal animation',
+      'Interactive share result button with looping shimmer/glint effect'
+    ],
+    tech: ['React Native', 'Expo', 'Reanimated 3', 'JavaScript'],
+    github: 'https://github.com/Yuvi4242/Matiks_Task',
+    live: 'https://drive.google.com/file/d/1ovDt_pdl3QIwhKEjhj6jDPsMkecUA5bI/view?usp=drivesdk',
+    architecture: 'pending'
+  },
+  {
+    id: 'greencart',
+    title: 'GreenCart',
+    tagline: 'Full-Stack E-Commerce Platform',
+    status: 'Contributor',
+    shortDesc: 'A comprehensive grocery e-commerce platform. Contributed to the core UI/UX by implementing a dynamic light/dark mode and a fully responsive search engine.',
+    problem: 'The application lacked accessibility features like a dark mode theme and needed an efficient, seamless way for users to search products across devices.',
+    solution: 'Engineered a robust theme-switching system and developed a highly optimized, fully responsive search bar component for real-time querying to enhance UX.',
+    features: [
+      'Implemented full light and dark mode theming functionality',
+      'Created a fully responsive, real-time search bar engine',
+      'Collaborated seamlessly on an open-source MERN stack codebase',
+      'Improved overall accessibility and user navigation experience'
+    ],
+    tech: ['React.js', 'Redux', 'Node.js', 'Express.js', 'MongoDB', 'Tailwind CSS'],
+    github: 'https://github.com/9140ayush/GREENCART',
+    live: 'https://greencart-six-pi.vercel.app/',
+    architecture: 'greencart'
   }
 ]
 
@@ -155,9 +193,22 @@ export function Projects() {
                     {project.status}
                   </span>
                   {!isPlaceholder && (
-                    <span className="text-xs font-mono text-muted flex items-center gap-1 group-hover:text-primary transition-colors">
-                      Details <ArrowRight size={12} />
-                    </span>
+                    <div className="flex items-center gap-3">
+                      {project.live && (
+                        <a 
+                          href={project.live} 
+                          target="_blank" 
+                          rel="noopener noreferrer" 
+                          onClick={(e) => e.stopPropagation()}
+                          className="flex items-center gap-1.5 text-xs font-mono px-2 py-0.5 bg-teal-accent/10 text-teal-accent border border-teal-accent/20 rounded hover:bg-teal-accent/20 hover:border-teal-accent/40 transition-colors z-10"
+                        >
+                          <ExternalLink size={10} /> Live
+                        </a>
+                      )}
+                      <span className="text-xs font-mono text-muted flex items-center gap-1 group-hover:text-primary transition-colors">
+                        Details <ArrowRight size={12} />
+                      </span>
+                    </div>
                   )}
                 </div>
 

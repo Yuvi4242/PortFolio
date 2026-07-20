@@ -67,7 +67,7 @@ export function Timeline() {
 
                 <div className="flex flex-col md:flex-row md:items-start gap-4">
                   
-                  <div className="md:w-32 flex-shrink-0 pt-1">
+                  <div className="md:w-48 flex-shrink-0 pt-1">
                     <span className="font-mono text-xs font-semibold text-teal-accent bg-teal-accent/5 border border-teal-accent/20 px-2.5 py-1 rounded-full uppercase tracking-wider whitespace-nowrap">
                       {item.year}
                     </span>

@@ -1,7 +1,7 @@
 import { useEffect, useState, lazy, Suspense } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { Button } from './ui/Button'
-import { ArrowRight, Download } from 'lucide-react'
+import { ArrowRight, ExternalLink } from 'lucide-react'
 
 const HeroCanvas = lazy(() => import('./HeroCanvas').then(module => ({ default: module.HeroCanvas })))
 
@@ -23,10 +23,16 @@ export function Hero() {
 
   return (
     <section id="home" className="relative min-h-screen flex items-center pt-20 overflow-hidden bg-base">
-      <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center w-full z-10">
+      <div className="absolute inset-0 z-0">
+        <Suspense fallback={<div className="absolute inset-0 flex items-center justify-center text-secondary font-mono text-xs opacity-50">Loading 3D Visualizer...</div>}>
+          <HeroCanvas />
+        </Suspense>
+      </div>
+
+      <div className="max-w-7xl mx-auto px-6 w-full z-10 pointer-events-none flex flex-col md:flex-row items-center justify-center gap-12 lg:gap-24">
         
-        {/* Left Side Content */}
-        <div className="lg:col-span-7 flex flex-col items-start text-left">
+        {/* Main Content */}
+        <div className="flex flex-col items-start text-left max-w-2xl pointer-events-auto">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -86,21 +92,38 @@ export function Hero() {
               Explore Work <ArrowRight size={16} />
             </Button>
             <Button 
-              href="/YuvrajSingh_CSE_GLAU.pdf"
-              download="YuvrajSingh_CSE_GLAU.pdf"
+              href="https://drive.google.com/file/d/1bGhiDzPv4wK7QvYv5fk1qiJzbeabte1D/view?usp=drivesdk"
+              target="_blank"
+              rel="noopener noreferrer"
               variant="secondary"
             >
-              Get Resume <Download size={16} />
+              View Resume <ExternalLink size={16} />
             </Button>
           </motion.div>
         </div>
 
-        {/* Right Side 3D Scene */}
-        <div className="lg:col-span-5 h-[350px] lg:h-[500px] relative w-full flex items-center justify-center">
-          <Suspense fallback={<div className="text-secondary font-mono text-xs opacity-50">Loading 3D Visualizer...</div>}>
-            <HeroCanvas />
-          </Suspense>
-        </div>
+        {/* Profile Card */}
+        <motion.div
+          initial={{ opacity: 0, scale: 0.9, rotate: -2 }}
+          animate={{ opacity: 1, scale: 1, rotate: 0 }}
+          transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1], delay: 0.2 }}
+          className="hidden lg:block w-80 xl:w-96 shrink-0 pointer-events-auto relative group"
+        >
+          {/* Subtle glow behind the card */}
+          <div className="absolute -inset-1 bg-gradient-to-tr from-teal-accent/20 to-transparent rounded-2xl blur-xl group-hover:blur-2xl transition-all duration-500 opacity-50" />
+          
+          <div className="relative rounded-2xl overflow-hidden border border-border-muted/50 bg-surface/50 p-2 shadow-2xl backdrop-blur-sm transition-transform duration-500 group-hover:-translate-y-2 group-hover:border-teal-accent/30">
+            <div className="relative rounded-xl overflow-hidden grayscale hover:grayscale-0 transition-all duration-500">
+              <img 
+                src="/profile.jpg" 
+                alt="Yuvraj Singh" 
+                className="w-full h-auto object-cover transform group-hover:scale-105 transition-transform duration-700"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0a] via-transparent to-transparent opacity-80" />
+            </div>
+          </div>
+        </motion.div>
+
       </div>
 
       {/* Minimal Scroll Affordance Indicator */}

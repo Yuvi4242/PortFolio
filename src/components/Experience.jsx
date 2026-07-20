@@ -4,7 +4,7 @@ import { SectionHeader } from './ui/SectionHeader'
 import { Card } from './ui/Card'
 import { Badge } from './ui/Badge'
 
-import { ChevronDown, ChevronUp, CheckCircle } from 'lucide-react'
+import { ChevronDown, ChevronUp, CheckCircle, ExternalLink } from 'lucide-react'
 
 const experiences = [
   {
@@ -36,7 +36,8 @@ const experiences = [
         title: 'Deployment Workflows',
         desc: 'Managed version control with Git and executed deployment workflows.'
       }
-    ]
+    ],
+    certificate: 'https://drive.google.com/file/d/1uc9Brt_SPNv8s0UggHevItsTij7D7rFx/view'
   },
   {
     id: 'deloitte',
@@ -59,7 +60,32 @@ const experiences = [
         title: 'Data Analytics',
         desc: 'Applied data analysis techniques to derive actionable insights.'
       }
-    ]
+    ],
+    certificate: 'https://drive.google.com/file/d/1TJHlAXAxuS-Awjz6uQTZJMT3yvCE_pMK/view'
+  },
+  {
+    id: 'devtrail-hackathon',
+    role: 'Hackathon Participant',
+    company: 'DevTrail Company',
+    period: '2025',
+    description: 'Participated in a fast-paced hackathon organized by DevTrail Company, focusing on rapid prototyping, innovative problem solving, and collaborative software development.',
+    stats: [
+      { label: 'Event Type', value: 'Hackathon' },
+      { label: 'Focus', value: 'Rapid Prototyping' },
+      { label: 'Format', value: 'Team Collaboration' }
+    ],
+    skills: ['Rapid Prototyping', 'Teamwork', 'Problem Solving', 'Time Management'],
+    contributions: [
+      {
+        title: 'Idea Incubation',
+        desc: 'Brainstormed and conceptualized an innovative solution to address the hackathon prompt.'
+      },
+      {
+        title: 'Rapid Development',
+        desc: 'Collaborated with team members to build a functional prototype within a strict time limit.'
+      }
+    ],
+    certificate: 'https://drive.google.com/file/d/1Ak2-0QIzNIVzWRzdtOzup3_ggZaJrIG-/view?usp=drivesdk'
   }
 ]
 
@@ -101,6 +127,17 @@ export function Experience() {
                       {exp.company}
                     </span>
                   </div>
+                  {exp.certificate && (
+                    <a 
+                      href={exp.certificate} 
+                      target="_blank" 
+                      rel="noopener noreferrer" 
+                      onClick={(e) => e.stopPropagation()}
+                      className="flex items-center gap-1.5 text-xs font-mono px-3 py-1.5 bg-teal-accent/10 text-teal-accent border border-teal-accent/30 rounded-full hover:bg-teal-accent/20 transition-colors shrink-0 z-10"
+                    >
+                      <ExternalLink size={12} /> View Certificate
+                    </a>
+                  )}
                 </div>
 
                 <p className="text-body text-sm mb-6 leading-relaxed">

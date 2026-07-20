@@ -7,6 +7,7 @@ import { ArchitectureMap } from './components/ArchitectureMap'
 import { Certifications } from './components/Certifications'
 import { Playground } from './components/Playground'
 import { Contact } from './components/Contact'
+import { Leetcode } from './components/Leetcode'
 
 function App() {
   return (
@@ -18,6 +19,7 @@ function App() {
         <Experience />
         <Projects />
         <ArchitectureMap />
+        <Leetcode />
         <Certifications />
         <Playground />
         <Contact />

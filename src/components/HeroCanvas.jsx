@@ -3,7 +3,7 @@ import { Canvas, useFrame, useThree } from '@react-three/fiber'
 import * as THREE from 'three'
 import { usePrefersReducedMotion } from '../hooks/usePrefersReducedMotion'
 
-function NodesNetwork({ count = 35 }) {
+function NodesNetwork({ count = 100 }) {
   const pointsRef = useRef(null)
   const linesRef = useRef(null)
   const prefersReducedMotion = usePrefersReducedMotion()
@@ -14,14 +14,14 @@ function NodesNetwork({ count = 35 }) {
     for (let i = 0; i < count; i++) {
       arr.push({
         position: new THREE.Vector3(
-          (Math.random() - 0.5) * 6,
-          (Math.random() - 0.5) * 6,
-          (Math.random() - 0.5) * 4
+          (Math.random() - 0.5) * 20,
+          (Math.random() - 0.5) * 15,
+          (Math.random() - 0.5) * 10
         ),
         velocity: new THREE.Vector3(
-          (Math.random() - 0.5) * 0.003,
-          (Math.random() - 0.5) * 0.003,
-          (Math.random() - 0.5) * 0.003
+          (Math.random() - 0.5) * 0.005,
+          (Math.random() - 0.5) * 0.005,
+          (Math.random() - 0.5) * 0.005
         )
       })
     }
@@ -45,9 +45,9 @@ function NodesNetwork({ count = 35 }) {
       if (!prefersReducedMotion) {
         node.position.add(node.velocity)
 
-        if (Math.abs(node.position.x) > 3) node.velocity.x *= -1
-        if (Math.abs(node.position.y) > 3) node.velocity.y *= -1
-        if (Math.abs(node.position.z) > 2) node.velocity.z *= -1
+        if (Math.abs(node.position.x) > 10) node.velocity.x *= -1
+        if (Math.abs(node.position.y) > 7.5) node.velocity.y *= -1
+        if (Math.abs(node.position.z) > 5) node.velocity.z *= -1
 
         const mouseWorld = new THREE.Vector3(
           (mouse.x * viewport.width) / 2,
@@ -69,7 +69,7 @@ function NodesNetwork({ count = 35 }) {
 
     pointsGeometry.attributes.position.needsUpdate = true
 
-    const maxDistance = 1.6
+    const maxDistance = 2.0
     for (let i = 0; i < count; i++) {
       for (let j = i + 1; j < count; j++) {
         const dist = nodes[i].position.distanceTo(nodes[j].position)
