@@ -1,8 +1,5 @@
 import { useState, useEffect } from 'react'
-import { motion } from 'framer-motion'
-import { SectionHeader } from './ui/SectionHeader'
 import { Card } from './ui/Card'
-import { usePrefersReducedMotion } from '../hooks/usePrefersReducedMotion'
 import { Target, Zap, BookOpen, ArrowRight } from 'lucide-react'
 
 // Radar Chart Component
@@ -110,7 +107,6 @@ const RadarChart = ({ data }) => {
 }
 
 export function Leetcode() {
-  const prefersReducedMotion = usePrefersReducedMotion()
   const [stats, setStats] = useState(null)
   const [skills, setSkills] = useState(null)
   const [loading, setLoading] = useState(true)
@@ -187,7 +183,7 @@ export function Leetcode() {
     <section id="leetcode" className="py-24 bg-[#0a0a0a] border-t border-border-muted relative">
       <div className="max-w-7xl mx-auto px-6">
         <div className="mb-12">
-          <p className="font-mono text-teal-accent text-xs tracking-widest uppercase mb-4">
+          <p className="font-mono text-orange-accent text-xs tracking-widest uppercase mb-4">
             // Coding Platform Metrics
           </p>
           <h2 className="text-4xl md:text-5xl font-bold text-primary tracking-tight mb-6">
@@ -217,7 +213,7 @@ export function Leetcode() {
               {/* Global Solved */}
               <Card className="p-6 bg-surface-hover/30 border-border-muted flex flex-col justify-between">
                 <div className="flex items-center gap-2 text-muted font-mono text-xs tracking-widest uppercase mb-4">
-                  <Target size={14} className="text-teal-accent" />
+                  <Target size={14} className="text-orange-accent" />
                   Global Solved
                 </div>
                 <div>
@@ -231,7 +227,7 @@ export function Leetcode() {
               {/* Difficulty Focus */}
               <Card className="p-6 bg-surface-hover/30 border-border-muted flex flex-col justify-between">
                 <div className="flex items-center gap-2 text-muted font-mono text-xs tracking-widest uppercase mb-4">
-                  <Zap size={14} className="text-teal-accent" />
+                  <Zap size={14} className="text-orange-accent" />
                   Difficulty Focus
                 </div>
                 <div>
@@ -244,7 +240,7 @@ export function Leetcode() {
             {/* Live Statistics */}
             <Card className="p-6 bg-surface-hover/30 border-border-muted relative">
               <div className="flex items-center gap-2 text-primary font-mono text-sm tracking-widest uppercase mb-8">
-                <div className="w-2 h-2 rounded-full bg-teal-accent animate-pulse"></div>
+                <div className="w-2 h-2 rounded-full bg-orange-accent animate-pulse"></div>
                 Live Leetcode Statistics
               </div>
               
@@ -263,7 +259,7 @@ export function Leetcode() {
                 </div>
                 <div className="flex flex-col items-center justify-center p-3 rounded bg-surface/50 border border-border-muted/50">
                   <span className="text-[10px] text-muted font-mono uppercase mb-2">Acceptance</span>
-                  <span className="text-xl font-bold text-teal-accent">{loading ? '...' : `${stats?.acceptance}%`}</span>
+                  <span className="text-xl font-bold text-orange-accent">{loading ? '...' : `${stats?.acceptance}%`}</span>
                 </div>
               </div>
 
@@ -274,19 +270,19 @@ export function Leetcode() {
                 </div>
                 <div className="flex gap-4">
                   <span>Contest Rating</span>
-                  <span className="text-teal-accent">1497</span>
+                  <span className="text-orange-accent">1497</span>
                 </div>
               </div>
 
               <div className="flex justify-between items-center text-xs font-mono border-t border-border-muted pt-4">
                 <span className="text-muted flex items-center gap-2">
-                  <span className="text-teal-accent">✓</span> Synchronized with LeetCode API
+                  <span className="text-orange-accent">✓</span> Synchronized with LeetCode API
                 </span>
                 <a 
                   href="https://leetcode.com/u/yuvraj_42_/" 
                   target="_blank" 
                   rel="noopener noreferrer"
-                  className="text-teal-accent hover:text-teal-accent/80 flex items-center gap-1 transition-colors uppercase tracking-wider"
+                  className="text-orange-accent hover:text-orange-accent/80 flex items-center gap-1 transition-colors uppercase tracking-wider"
                 >
                   Profile Link <ArrowRight size={12} />
                 </a>
@@ -296,7 +292,7 @@ export function Leetcode() {
             {/* Algorithmic Mindset */}
             <Card className="p-6 bg-surface-hover/30 border-border-muted">
               <div className="flex items-center gap-2 text-primary font-bold mb-3">
-                <BookOpen size={18} className="text-teal-accent" />
+                <BookOpen size={18} className="text-orange-accent" />
                 Algorithmic Mindset
               </div>
               <p className="text-muted text-sm leading-relaxed">

@@ -113,14 +113,14 @@ export function Experience() {
               <Card 
                 key={exp.id}
                 onClick={() => handleToggle(exp.id)}
-                className="group relative cursor-pointer overflow-hidden border-border-muted hover:border-teal-accent/50 transition-colors"
+                className="group relative cursor-pointer overflow-hidden border-border-muted hover:border-orange-accent/50 transition-colors"
               >
                 <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-6">
                   <div>
-                    <span className="font-mono text-xs text-teal-accent font-semibold block mb-1">
+                    <span className="font-mono text-xs text-orange-accent font-semibold block mb-1">
                       {exp.period}
                     </span>
-                    <h3 className="text-2xl font-bold text-primary group-hover:text-teal-accent transition-colors flex items-center gap-2">
+                    <h3 className="text-2xl font-bold text-primary group-hover:text-orange-accent transition-colors flex items-center gap-2">
                       {exp.role}
                     </h3>
                     <span className="text-base text-secondary font-mono">
@@ -133,7 +133,7 @@ export function Experience() {
                       target="_blank" 
                       rel="noopener noreferrer" 
                       onClick={(e) => e.stopPropagation()}
-                      className="flex items-center gap-1.5 text-xs font-mono px-3 py-1.5 bg-teal-accent/10 text-teal-accent border border-teal-accent/30 rounded-full hover:bg-teal-accent/20 transition-colors shrink-0 z-10"
+                      className="flex items-center gap-1.5 text-xs font-mono px-3 py-1.5 bg-orange-accent/10 text-orange-accent border border-orange-accent/30 rounded-full hover:bg-orange-accent/20 transition-colors shrink-0 z-10"
                     >
                       <ExternalLink size={12} /> View Certificate
                     </a>
@@ -181,14 +181,14 @@ export function Experience() {
                       className="overflow-hidden"
                     >
                       <div className="pt-6 border-t border-border-muted/30 mt-4 space-y-4">
-                        <h4 className="font-mono text-xs text-teal-accent font-semibold tracking-wider uppercase mb-3">
+                        <h4 className="font-mono text-xs text-orange-accent font-semibold tracking-wider uppercase mb-3">
                           // CORE CONTRIBUTIONS & ARCHITECTURAL IMPACT
                         </h4>
                         
                         <ul className="space-y-3.5 text-sm text-secondary">
                           {exp.contributions.map((ctb, idx) => (
                             <li key={idx} className="flex gap-3">
-                              <CheckCircle size={16} className="text-teal-accent shrink-0 mt-0.5" />
+                              <CheckCircle size={16} className="text-orange-accent shrink-0 mt-0.5" />
                               <div>
                                 <strong className="text-primary block font-sans">{ctb.title}</strong>
                                 {ctb.desc}

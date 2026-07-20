@@ -23,7 +23,7 @@ export function SectionHeader({ title, subtitle, category, className = '', ...pr
       {...props}
     >
       {category && (
-        <span className="font-mono text-xs uppercase tracking-widest text-teal-accent font-semibold mb-2 block">
+        <span className="font-mono text-xs uppercase tracking-widest text-orange-accent font-semibold mb-2 block">
           // {category}
         </span>
       )}

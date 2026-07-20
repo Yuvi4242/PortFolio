@@ -38,7 +38,7 @@ export function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
           >
-            <span className="font-mono text-xs tracking-widest text-teal-accent font-semibold mb-3 block">
+            <span className="font-mono text-xs tracking-widest text-orange-accent font-semibold mb-3 block">
               // DESIGNED & ENGINEERED FOR IMPACT
             </span>
             <h1 className="text-5xl md:text-7xl font-extrabold text-primary leading-[1.1] mb-4 tracking-tight">
@@ -54,7 +54,7 @@ export function Hero() {
                 animate={{ y: 0, opacity: 1 }}
                 exit={{ y: -20, opacity: 0 }}
                 transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
-                className="text-xl md:text-3xl font-mono text-teal-accent font-bold tracking-tight block"
+                className="text-xl md:text-3xl font-mono text-orange-accent font-bold tracking-tight block"
               >
                 {roles[roleIndex]}
               </motion.span>
@@ -110,9 +110,9 @@ export function Hero() {
           className="hidden lg:block w-80 xl:w-96 shrink-0 pointer-events-auto relative group"
         >
           {/* Subtle glow behind the card */}
-          <div className="absolute -inset-1 bg-gradient-to-tr from-teal-accent/20 to-transparent rounded-2xl blur-xl group-hover:blur-2xl transition-all duration-500 opacity-50" />
+          <div className="absolute -inset-1 bg-gradient-to-tr from-orange-accent/20 to-transparent rounded-2xl blur-xl group-hover:blur-2xl transition-all duration-500 opacity-50" />
           
-          <div className="relative rounded-2xl overflow-hidden border border-border-muted/50 bg-surface/50 p-2 shadow-2xl backdrop-blur-sm transition-transform duration-500 group-hover:-translate-y-2 group-hover:border-teal-accent/30">
+          <div className="relative rounded-2xl overflow-hidden border border-border-muted/50 bg-surface/50 p-2 shadow-2xl backdrop-blur-sm transition-transform duration-500 group-hover:-translate-y-2 group-hover:border-orange-accent/30">
             <div className="relative rounded-xl overflow-hidden grayscale hover:grayscale-0 transition-all duration-500">
               <img 
                 src="/profile.jpg" 
@@ -131,7 +131,7 @@ export function Hero() {
         <span className="font-mono text-[10px] tracking-widest text-muted">SCROLL</span>
         <div className="w-[1px] h-10 bg-border-muted relative overflow-hidden">
           <motion.div 
-            className="absolute top-0 left-0 w-full h-3 bg-teal-accent"
+            className="absolute top-0 left-0 w-full h-3 bg-orange-accent"
             animate={{
               y: [0, 28, 0]
             }}

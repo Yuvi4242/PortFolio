@@ -91,7 +91,7 @@ export function Contact() {
           {/* Left Column: CTA & Details */}
           <div className="lg:col-span-6 text-left flex flex-col justify-between h-full">
             <div>
-              <span className="font-mono text-xs text-teal-accent font-semibold tracking-wider block mb-3">
+              <span className="font-mono text-xs text-orange-accent font-semibold tracking-wider block mb-3">
                 // NEXT STEP
               </span>
               <h2 className="text-4xl md:text-6xl font-extrabold text-primary mb-6 tracking-tight">
@@ -103,15 +103,15 @@ export function Contact() {
 
               <div className="space-y-4 mb-10">
                 <div className="flex items-center gap-3 text-secondary text-sm">
-                  <Mail size={16} className="text-teal-accent shrink-0" />
+                  <Mail size={16} className="text-orange-accent shrink-0" />
                   <a href="mailto:yuvrajsingh43344@gmail.com" className="hover:text-primary transition-colors">yuvrajsingh43344@gmail.com</a>
                 </div>
                 <div className="flex items-center gap-3 text-secondary text-sm">
-                  <Phone size={16} className="text-teal-accent shrink-0" />
+                  <Phone size={16} className="text-orange-accent shrink-0" />
                   <a href="tel:+916353768151" className="hover:text-primary transition-colors">+91 6353768151</a>
                 </div>
                 <div className="flex items-center gap-3 text-secondary text-sm">
-                  <MapPin size={16} className="text-teal-accent shrink-0" />
+                  <MapPin size={16} className="text-orange-accent shrink-0" />
                   <span>Banda, Uttar Pradesh, India</span>
                 </div>
               </div>
@@ -173,7 +173,7 @@ export function Contact() {
                     exit={{ opacity: 0, scale: 0.95 }}
                     className="flex flex-col items-center justify-center py-12 text-center"
                   >
-                    <div className="w-12 h-12 rounded-full bg-teal-accent/10 border border-teal-accent/30 flex items-center justify-center text-teal-accent mb-4">
+                    <div className="w-12 h-12 rounded-full bg-orange-accent/10 border border-orange-accent/30 flex items-center justify-center text-orange-accent mb-4">
                       <CheckCircle size={24} />
                     </div>
                     <h3 className="text-lg font-bold text-primary mb-2">✅ Message sent successfully!</h3>
@@ -208,7 +208,7 @@ export function Contact() {
                           value={formData.name}
                           onChange={handleChange}
                           placeholder="Your name"
-                          className="w-full bg-base border border-border-muted focus:border-teal-accent text-primary rounded-lg px-4 py-2.5 text-sm focus:outline-none transition-colors"
+                          className="w-full bg-base border border-border-muted focus:border-orange-accent text-primary rounded-lg px-4 py-2.5 text-sm focus:outline-none transition-colors"
                         />
                       </div>
                       <div>
@@ -221,7 +221,7 @@ export function Contact() {
                           value={formData.email}
                           onChange={handleChange}
                           placeholder="your.email@example.com"
-                          className="w-full bg-base border border-border-muted focus:border-teal-accent text-primary rounded-lg px-4 py-2.5 text-sm focus:outline-none transition-colors"
+                          className="w-full bg-base border border-border-muted focus:border-orange-accent text-primary rounded-lg px-4 py-2.5 text-sm focus:outline-none transition-colors"
                         />
                       </div>
                     </div>
@@ -236,7 +236,7 @@ export function Contact() {
                           value={formData.phone}
                           onChange={handleChange}
                           placeholder="Your phone number"
-                          className="w-full bg-base border border-border-muted focus:border-teal-accent text-primary rounded-lg px-4 py-2.5 text-sm focus:outline-none transition-colors"
+                          className="w-full bg-base border border-border-muted focus:border-orange-accent text-primary rounded-lg px-4 py-2.5 text-sm focus:outline-none transition-colors"
                         />
                       </div>
                       <div>
@@ -248,7 +248,7 @@ export function Contact() {
                           value={formData.company}
                           onChange={handleChange}
                           placeholder="Your company name"
-                          className="w-full bg-base border border-border-muted focus:border-teal-accent text-primary rounded-lg px-4 py-2.5 text-sm focus:outline-none transition-colors"
+                          className="w-full bg-base border border-border-muted focus:border-orange-accent text-primary rounded-lg px-4 py-2.5 text-sm focus:outline-none transition-colors"
                         />
                       </div>
                     </div>
@@ -263,7 +263,7 @@ export function Contact() {
                         value={formData.subject}
                         onChange={handleChange}
                         placeholder="Inquiry / Collaboration"
-                        className="w-full bg-base border border-border-muted focus:border-teal-accent text-primary rounded-lg px-4 py-2.5 text-sm focus:outline-none transition-colors"
+                        className="w-full bg-base border border-border-muted focus:border-orange-accent text-primary rounded-lg px-4 py-2.5 text-sm focus:outline-none transition-colors"
                       />
                     </div>
 
@@ -277,7 +277,7 @@ export function Contact() {
                         value={formData.message}
                         onChange={handleChange}
                         placeholder="Your message details..."
-                        className="w-full bg-base border border-border-muted focus:border-teal-accent text-primary rounded-lg px-4 py-2.5 text-sm focus:outline-none transition-colors resize-none"
+                        className="w-full bg-base border border-border-muted focus:border-orange-accent text-primary rounded-lg px-4 py-2.5 text-sm focus:outline-none transition-colors resize-none"
                       />
                     </div>
 
@@ -312,7 +312,7 @@ export function Contact() {
 
           <div className="flex items-center gap-4 text-xs text-secondary font-mono flex-wrap">
             <div className="flex items-center gap-2">
-              <MapPin size={14} className="text-teal-accent" />
+              <MapPin size={14} className="text-orange-accent" />
               <span>Banda, India</span>
             </div>
             <span>•</span>

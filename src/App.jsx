@@ -11,7 +11,7 @@ import { Leetcode } from './components/Leetcode'
 
 function App() {
   return (
-    <div className="bg-base min-h-screen text-primary relative selection:bg-teal-accent selection:text-base font-sans overflow-x-hidden">
+    <div className="bg-base min-h-screen text-primary relative selection:bg-orange-accent selection:text-base font-sans overflow-x-hidden">
       <Navbar />
       <main>
         <Hero />

@@ -186,10 +186,10 @@ export function Projects() {
               <Card 
                 key={project.id}
                 onClick={() => setSelectedProject(project)}
-                className={`flex flex-col h-full hover:border-teal-accent/40 cursor-pointer ${isPlaceholder ? 'opacity-70 hover:opacity-90' : ''}`}
+                className={`animated-border flex flex-col h-full cursor-pointer ${isPlaceholder ? 'opacity-70 hover:opacity-90' : ''}`}
               >
                 <div className="flex justify-between items-start mb-4">
-                  <span className={`font-mono text-[9px] tracking-wider font-semibold uppercase px-2 py-0.5 rounded border ${isPlaceholder ? 'text-muted border-border-muted bg-surface-hover' : 'text-teal-accent border-teal-accent/30 bg-teal-accent/5'}`}>
+                  <span className={`font-mono text-[9px] tracking-wider font-semibold uppercase px-2 py-0.5 rounded border ${isPlaceholder ? 'text-muted border-border-muted bg-surface-hover' : 'text-orange-accent border-orange-accent/30 bg-orange-accent/5'}`}>
                     {project.status}
                   </span>
                   {!isPlaceholder && (
@@ -200,7 +200,7 @@ export function Projects() {
                           target="_blank" 
                           rel="noopener noreferrer" 
                           onClick={(e) => e.stopPropagation()}
-                          className="flex items-center gap-1.5 text-xs font-mono px-2 py-0.5 bg-teal-accent/10 text-teal-accent border border-teal-accent/20 rounded hover:bg-teal-accent/20 hover:border-teal-accent/40 transition-colors z-10"
+                          className="flex items-center gap-1.5 text-xs font-mono px-2 py-0.5 bg-orange-accent/10 text-orange-accent border border-orange-accent/20 rounded hover:bg-orange-accent/20 hover:border-orange-accent/40 transition-colors z-10"
                         >
                           <ExternalLink size={10} /> Live
                         </a>
@@ -257,7 +257,7 @@ export function Projects() {
                 className="fixed top-0 right-0 h-full w-full max-w-xl bg-surface border-l border-border-muted z-50 p-6 md:p-8 overflow-y-auto text-left shadow-2xl"
               >
                 <div className="flex justify-between items-center mb-6">
-                  <span className={`font-mono text-[9px] tracking-wider uppercase px-2 py-0.5 rounded border ${selectedProject.status === 'Incoming' ? 'text-muted border-border-muted' : 'text-teal-accent border-teal-accent/30 bg-teal-accent/5'}`}>
+                  <span className={`font-mono text-[9px] tracking-wider uppercase px-2 py-0.5 rounded border ${selectedProject.status === 'Incoming' ? 'text-muted border-border-muted' : 'text-orange-accent border-orange-accent/30 bg-orange-accent/5'}`}>
                     {selectedProject.status} Project
                   </span>
                   <button 
@@ -271,7 +271,7 @@ export function Projects() {
                 <h3 className="text-3xl font-bold text-primary mb-1">
                   {selectedProject.title}
                 </h3>
-                <span className="font-mono text-sm text-teal-accent block mb-6">
+                <span className="font-mono text-sm text-orange-accent block mb-6">
                   {selectedProject.tagline}
                 </span>
 
@@ -303,7 +303,7 @@ export function Projects() {
                     <ul className="space-y-2.5">
                       {selectedProject.features.map((feature, idx) => (
                         <li key={idx} className="flex gap-2.5 text-sm text-secondary">
-                          <span className="text-teal-accent font-semibold font-mono">→</span>
+                          <span className="text-orange-accent font-semibold font-mono">→</span>
                           <span>{feature}</span>
                         </li>
                       ))}

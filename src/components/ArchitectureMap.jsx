@@ -249,7 +249,7 @@ export function ArchitectureMap() {
                           {getConnectedProjects().map((proj, idx) => (
                             <span 
                               key={idx} 
-                              className="text-xs font-mono font-medium text-teal-accent bg-teal-accent/5 border border-teal-accent/20 px-2 py-0.5 rounded"
+                              className="text-xs font-mono font-medium text-orange-accent bg-orange-accent/5 border border-orange-accent/20 px-2 py-0.5 rounded"
                             >
                               {proj}
                             </span>

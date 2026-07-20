@@ -39,8 +39,8 @@ export function Button({ children, onClick, className = '', variant = 'primary',
 
   const baseStyles = 'relative inline-flex items-center justify-center font-sans font-medium rounded-lg transition-all duration-200 overflow-hidden focus:outline-none'
   const variants = {
-    primary: 'bg-teal-accent hover:bg-teal-accent-light text-base text-white border border-teal-accent hover:border-teal-accent-light px-6 py-3 cursor-pointer shadow-md shadow-teal-accent/10',
-    secondary: 'bg-transparent text-primary border border-border-muted hover:border-teal-accent hover:bg-surface px-6 py-3 cursor-pointer',
+    primary: 'bg-orange-accent hover:bg-orange-accent-light text-base text-white border border-orange-accent hover:border-orange-accent-light px-6 py-3 cursor-pointer shadow-md shadow-orange-accent/10',
+    secondary: 'bg-transparent text-primary border border-border-muted hover:border-orange-accent hover:bg-surface px-6 py-3 cursor-pointer',
     tertiary: 'bg-transparent text-secondary hover:text-primary px-4 py-2 text-sm border border-transparent hover:border-border-muted hover:bg-surface cursor-pointer'
   }
 

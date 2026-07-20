@@ -557,37 +557,37 @@ export function Playground() {
         <div className="flex justify-center gap-3 mb-8 flex-wrap">
           <button
             onClick={() => setActiveTab('pathfinding')}
-            className={`flex items-center gap-2 px-5 py-2.5 rounded-full border text-sm font-mono font-medium transition-all cursor-pointer ${activeTab === 'pathfinding' ? 'bg-teal-accent text-white border-teal-accent' : 'bg-surface border-border-muted text-secondary hover:text-primary'}`}
+            className={`flex items-center gap-2 px-5 py-2.5 rounded-full border text-sm font-mono font-medium transition-all cursor-pointer ${activeTab === 'pathfinding' ? 'bg-orange-accent text-white border-orange-accent' : 'bg-surface border-border-muted text-secondary hover:text-primary'}`}
           >
             <Grid size={15} /> Pathfinding (Dijkstra)
           </button>
           <button
             onClick={() => setActiveTab('sorting')}
-            className={`flex items-center gap-2 px-5 py-2.5 rounded-full border text-sm font-mono font-medium transition-all cursor-pointer ${activeTab === 'sorting' ? 'bg-teal-accent text-white border-teal-accent' : 'bg-surface border-border-muted text-secondary hover:text-primary'}`}
+            className={`flex items-center gap-2 px-5 py-2.5 rounded-full border text-sm font-mono font-medium transition-all cursor-pointer ${activeTab === 'sorting' ? 'bg-orange-accent text-white border-orange-accent' : 'bg-surface border-border-muted text-secondary hover:text-primary'}`}
           >
             <BarChart3 size={15} /> Sorting Visualizer
           </button>
           <button
             onClick={() => setActiveTab('api')}
-            className={`flex items-center gap-2 px-5 py-2.5 rounded-full border text-sm font-mono font-medium transition-all cursor-pointer ${activeTab === 'api' ? 'bg-teal-accent text-white border-teal-accent' : 'bg-surface border-border-muted text-secondary hover:text-primary'}`}
+            className={`flex items-center gap-2 px-5 py-2.5 rounded-full border text-sm font-mono font-medium transition-all cursor-pointer ${activeTab === 'api' ? 'bg-orange-accent text-white border-orange-accent' : 'bg-surface border-border-muted text-secondary hover:text-primary'}`}
           >
             <Radio size={15} /> API Flow Simulation
           </button>
           <button
             onClick={() => setActiveTab('gol')}
-            className={`flex items-center gap-2 px-5 py-2.5 rounded-full border text-sm font-mono font-medium transition-all cursor-pointer ${activeTab === 'gol' ? 'bg-teal-accent text-white border-teal-accent' : 'bg-surface border-border-muted text-secondary hover:text-primary'}`}
+            className={`flex items-center gap-2 px-5 py-2.5 rounded-full border text-sm font-mono font-medium transition-all cursor-pointer ${activeTab === 'gol' ? 'bg-orange-accent text-white border-orange-accent' : 'bg-surface border-border-muted text-secondary hover:text-primary'}`}
           >
             <Cpu size={15} /> Conway's Game of Life
           </button>
           <button
             onClick={() => setActiveTab('minesweeper')}
-            className={`flex items-center gap-2 px-5 py-2.5 rounded-full border text-sm font-mono font-medium transition-all cursor-pointer ${activeTab === 'minesweeper' ? 'bg-teal-accent text-white border-teal-accent' : 'bg-surface border-border-muted text-secondary hover:text-primary'}`}
+            className={`flex items-center gap-2 px-5 py-2.5 rounded-full border text-sm font-mono font-medium transition-all cursor-pointer ${activeTab === 'minesweeper' ? 'bg-orange-accent text-white border-orange-accent' : 'bg-surface border-border-muted text-secondary hover:text-primary'}`}
           >
             <Bomb size={15} /> Logic Sweeper
           </button>
           <button
             onClick={() => setActiveTab('nqueens')}
-            className={`flex items-center gap-2 px-5 py-2.5 rounded-full border text-sm font-mono font-medium transition-all cursor-pointer ${activeTab === 'nqueens' ? 'bg-teal-accent text-white border-teal-accent' : 'bg-surface border-border-muted text-secondary hover:text-primary'}`}
+            className={`flex items-center gap-2 px-5 py-2.5 rounded-full border text-sm font-mono font-medium transition-all cursor-pointer ${activeTab === 'nqueens' ? 'bg-orange-accent text-white border-orange-accent' : 'bg-surface border-border-muted text-secondary hover:text-primary'}`}
           >
             <Crown size={15} /> N-Queens
           </button>
@@ -628,11 +628,11 @@ export function Playground() {
                       {grid.map((row, rIdx) =>
                         row.map((cell, cIdx) => {
                           let cellClass = 'bg-surface border-border-muted/30'
-                          if (cell.isStart) cellClass = 'bg-teal-accent border-teal-accent shadow-md shadow-teal-accent/20'
+                          if (cell.isStart) cellClass = 'bg-orange-accent border-orange-accent shadow-md shadow-orange-accent/20'
                           else if (cell.isEnd) cellClass = 'bg-rose-600 border-rose-600'
                           else if (cell.isWall) cellClass = 'bg-muted border-muted'
-                          else if (cell.isPath) cellClass = 'bg-teal-accent/80 border-teal-accent shadow-sm'
-                          else if (cell.isVisited) cellClass = 'bg-teal-accent/20 border-teal-accent/30'
+                          else if (cell.isPath) cellClass = 'bg-orange-accent/80 border-orange-accent shadow-sm'
+                          else if (cell.isVisited) cellClass = 'bg-orange-accent/20 border-orange-accent/30'
 
                           return (
                             <div
@@ -680,7 +680,7 @@ export function Playground() {
                           max="150"
                           value={sortSpeed}
                           onChange={(e) => setSortSpeed(Number(e.target.value))}
-                          className="w-20 accent-teal-accent bg-base border border-border-muted rounded-full"
+                          className="w-20 accent-orange-accent bg-base border border-border-muted rounded-full"
                           disabled={isSortingRunning}
                         />
                       </div>
@@ -695,7 +695,7 @@ export function Playground() {
                       
                       let barColor = 'bg-secondary/40'
                       if (isSwapping) barColor = 'bg-rose-500'
-                      else if (isComparing) barColor = 'bg-teal-accent'
+                      else if (isComparing) barColor = 'bg-orange-accent'
 
                       return (
                         <div
@@ -737,7 +737,7 @@ export function Playground() {
                     
                     {/* Node 1: Client */}
                     <div className="flex flex-col items-center z-10">
-                      <div className={`w-10 h-10 rounded-lg border flex items-center justify-center font-mono text-[10px] font-bold ${apiStep === 1 || apiStep === 0 && isApiSimulating ? 'bg-teal-accent border-teal-accent text-white' : 'bg-surface border-border-muted text-secondary'}`}>
+                      <div className={`w-10 h-10 rounded-lg border flex items-center justify-center font-mono text-[10px] font-bold ${apiStep === 1 || apiStep === 0 && isApiSimulating ? 'bg-orange-accent border-orange-accent text-white' : 'bg-surface border-border-muted text-secondary'}`}>
                         Client
                       </div>
                     </div>
@@ -746,14 +746,14 @@ export function Playground() {
                     <div className="flex-1 h-[2px] bg-border-muted relative mx-2">
                       {apiStep === 1 && (
                         <motion.div 
-                          className="absolute w-3 h-3 bg-teal-accent rounded-full -top-[5px]"
+                          className="absolute w-3 h-3 bg-orange-accent rounded-full -top-[5px]"
                           animate={{ left: ['0%', '100%'] }}
                           transition={{ duration: 0.8, ease: 'linear', repeat: Infinity }}
                         />
                       )}
                       {apiStep === 4 && (
                         <motion.div 
-                          className="absolute w-3 h-3 bg-teal-accent rounded-full -top-[5px]"
+                          className="absolute w-3 h-3 bg-orange-accent rounded-full -top-[5px]"
                           animate={{ left: ['100%', '0%'] }}
                           transition={{ duration: 0.8, ease: 'linear', repeat: Infinity }}
                         />
@@ -762,7 +762,7 @@ export function Playground() {
 
                     {/* Node 2: Gateway */}
                     <div className="flex flex-col items-center z-10">
-                      <div className={`w-10 h-10 rounded-lg border flex items-center justify-center font-mono text-[10px] font-bold ${apiStep === 2 || apiStep === 4 ? 'bg-teal-accent border-teal-accent text-white' : 'bg-surface border-border-muted text-secondary'}`}>
+                      <div className={`w-10 h-10 rounded-lg border flex items-center justify-center font-mono text-[10px] font-bold ${apiStep === 2 || apiStep === 4 ? 'bg-orange-accent border-orange-accent text-white' : 'bg-surface border-border-muted text-secondary'}`}>
                         Server
                       </div>
                     </div>
@@ -771,14 +771,14 @@ export function Playground() {
                     <div className="flex-1 h-[2px] bg-border-muted relative mx-2">
                       {apiStep === 2 && (
                         <motion.div 
-                          className="absolute w-3 h-3 bg-teal-accent rounded-full -top-[5px]"
+                          className="absolute w-3 h-3 bg-orange-accent rounded-full -top-[5px]"
                           animate={{ left: ['0%', '100%'] }}
                           transition={{ duration: 0.8, ease: 'linear', repeat: Infinity }}
                         />
                       )}
                       {apiStep === 3 && (
                         <motion.div 
-                          className="absolute w-3 h-3 bg-teal-accent rounded-full -top-[5px]"
+                          className="absolute w-3 h-3 bg-orange-accent rounded-full -top-[5px]"
                           animate={{ left: ['100%', '0%'] }}
                           transition={{ duration: 0.8, ease: 'linear', repeat: Infinity }}
                         />
@@ -787,7 +787,7 @@ export function Playground() {
 
                     {/* Node 3: Database */}
                     <div className="flex flex-col items-center z-10">
-                      <div className={`w-10 h-10 rounded-lg border flex items-center justify-center font-mono text-[10px] font-bold ${apiStep === 3 ? 'bg-teal-accent border-teal-accent text-white' : 'bg-surface border-border-muted text-secondary'}`}>
+                      <div className={`w-10 h-10 rounded-lg border flex items-center justify-center font-mono text-[10px] font-bold ${apiStep === 3 ? 'bg-orange-accent border-orange-accent text-white' : 'bg-surface border-border-muted text-secondary'}`}>
                         DB
                       </div>
                     </div>
@@ -847,7 +847,7 @@ export function Playground() {
                             onClick={() => handleGolCellClick(rIdx, cIdx)}
                             className={`w-5 h-5 md:w-6 md:h-6 rounded-[3px] border cursor-pointer transition-colors duration-200 ${
                               isAlive 
-                                ? 'bg-teal-accent border-teal-accent shadow-md shadow-teal-accent/20' 
+                                ? 'bg-orange-accent border-orange-accent shadow-md shadow-orange-accent/20' 
                                 : 'bg-surface border-border-muted/30 hover:bg-surface-hover'
                             }`}
                           />
@@ -873,13 +873,13 @@ export function Playground() {
                     <div className="text-left">
                       <h4 className="text-lg font-bold text-primary flex items-center gap-2">
                         Logic Sweeper
-                        {mineGameState === 'won' && <span className="text-teal-accent flex items-center gap-1 text-xs"><Trophy size={14} /> Victory!</span>}
+                        {mineGameState === 'won' && <span className="text-orange-accent flex items-center gap-1 text-xs"><Trophy size={14} /> Victory!</span>}
                         {mineGameState === 'lost' && <span className="text-rose-500 flex items-center gap-1 text-xs"><Frown size={14} /> Game Over</span>}
                       </h4>
                       <p className="text-xs text-muted">Left click to reveal, Right click to flag. Clear all safe cells.</p>
                     </div>
                     <div className="flex flex-wrap gap-3 items-center">
-                      <div className="px-3 py-1.5 bg-surface border border-border-muted rounded-md text-sm font-mono text-teal-accent flex items-center gap-2 shadow-sm">
+                      <div className="px-3 py-1.5 bg-surface border border-border-muted rounded-md text-sm font-mono text-orange-accent flex items-center gap-2 shadow-sm">
                         <Flag size={14} /> {flagsCount} Flags
                       </div>
                       <Button onClick={initMinesweeper} variant="secondary" className="py-2 px-4 text-xs font-mono">
@@ -995,7 +995,7 @@ export function Playground() {
                                   animate={{ scale: 1 }}
                                   transition={{ type: 'spring', stiffness: 300, damping: 20 }}
                                 >
-                                  <Crown size={24} className={isAttacked ? "text-rose-500" : "text-teal-accent drop-shadow-[0_0_8px_rgba(45,212,191,0.5)]"} />
+                                  <Crown size={24} className={isAttacked ? "text-rose-500" : "text-orange-accent drop-shadow-[0_0_8px_rgba(45,212,191,0.5)]"} />
                                 </motion.div>
                               )}
                             </div>

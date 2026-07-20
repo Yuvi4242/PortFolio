@@ -170,7 +170,7 @@ export function HeroCanvas() {
   if (prefersReducedMotion) {
     return (
       <div className="absolute inset-0 flex items-center justify-center pointer-events-none opacity-20">
-        <svg className="w-[85%] h-[85%] max-w-[500px] text-teal-accent" viewBox="0 0 100 100" fill="none" stroke="currentColor">
+        <svg className="w-[85%] h-[85%] max-w-[500px] text-orange-accent" viewBox="0 0 100 100" fill="none" stroke="currentColor">
           <circle cx="20" cy="30" r="1.5" fill="currentColor"/>
           <circle cx="50" cy="20" r="1.5" fill="currentColor"/>
           <circle cx="80" cy="35" r="1.5" fill="currentColor"/>

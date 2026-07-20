@@ -2,7 +2,7 @@ import { motion } from 'framer-motion'
 import { SectionHeader } from './ui/SectionHeader'
 import { Card } from './ui/Card'
 import { usePrefersReducedMotion } from '../hooks/usePrefersReducedMotion'
-import { ShieldCheck, Award, Layers, Target, ExternalLink } from 'lucide-react'
+import { ShieldCheck, Award, Layers, ExternalLink } from 'lucide-react'
 
 const credentials = [
   {
@@ -78,12 +78,12 @@ export function Certifications() {
                 viewport={{ once: true, margin: "-100px" }}
                 transition={{ duration: 0.5, delay: idx * 0.1, ease: [0.16, 1, 0.3, 1] }}
               >
-                <Card className="h-full flex items-start gap-4 border-border-muted hover:border-teal-accent/30 bg-surface-hover/30">
-                  <div className="p-3 bg-surface border border-border-muted rounded-lg text-teal-accent shrink-0">
+                <Card className="h-full flex items-start gap-4 border-border-muted hover:border-orange-accent/30 bg-surface-hover/30">
+                  <div className="p-3 bg-surface border border-border-muted rounded-lg text-orange-accent shrink-0">
                     <Icon size={20} />
                   </div>
                   <div>
-                    <span className="font-mono text-[9px] tracking-wider uppercase px-2 py-0.5 rounded border border-teal-accent/20 bg-teal-accent/5 text-teal-accent mb-2.5 inline-block">
+                    <span className="font-mono text-[9px] tracking-wider uppercase px-2 py-0.5 rounded border border-orange-accent/20 bg-orange-accent/5 text-orange-accent mb-2.5 inline-block">
                       {cred.level}
                     </span>
                     <h3 className="text-lg font-bold text-primary mb-1">
@@ -100,7 +100,7 @@ export function Certifications() {
                         href={cred.certificate} 
                         target="_blank" 
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1.5 text-xs font-mono px-3 py-1.5 bg-teal-accent/10 text-teal-accent border border-teal-accent/30 rounded-full hover:bg-teal-accent/20 transition-colors"
+                        className="inline-flex items-center gap-1.5 text-xs font-mono px-3 py-1.5 bg-orange-accent/10 text-orange-accent border border-orange-accent/30 rounded-full hover:bg-orange-accent/20 transition-colors"
                       >
                         <ExternalLink size={12} /> View Certificate
                       </a>

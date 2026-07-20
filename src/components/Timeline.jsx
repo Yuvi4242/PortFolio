@@ -2,7 +2,7 @@ import { motion } from 'framer-motion'
 import { SectionHeader } from './ui/SectionHeader'
 import { Card } from './ui/Card'
 import { usePrefersReducedMotion } from '../hooks/usePrefersReducedMotion'
-import { GraduationCap, Briefcase, Award, Code } from 'lucide-react'
+import { GraduationCap, Briefcase } from 'lucide-react'
 
 const timelineItems = [
   {
@@ -61,14 +61,14 @@ export function Timeline() {
                 transition={{ duration: 0.5, delay: index * 0.1, ease: [0.16, 1, 0.3, 1] }}
                 className="relative group animate-reveal"
               >
-                <div className="absolute -left-[41px] md:-left-[73px] top-1.5 w-6 h-6 rounded-full bg-surface border border-border-muted flex items-center justify-center transition-colors group-hover:border-teal-accent z-10 shadow-sm">
-                  <Icon size={12} className="text-secondary group-hover:text-teal-accent transition-colors" />
+                <div className="absolute -left-[41px] md:-left-[73px] top-1.5 w-6 h-6 rounded-full bg-surface border border-border-muted flex items-center justify-center transition-colors group-hover:border-orange-accent z-10 shadow-sm">
+                  <Icon size={12} className="text-secondary group-hover:text-orange-accent transition-colors" />
                 </div>
 
                 <div className="flex flex-col md:flex-row md:items-start gap-4">
                   
                   <div className="md:w-48 flex-shrink-0 pt-1">
-                    <span className="font-mono text-xs font-semibold text-teal-accent bg-teal-accent/5 border border-teal-accent/20 px-2.5 py-1 rounded-full uppercase tracking-wider whitespace-nowrap">
+                    <span className="font-mono text-xs font-semibold text-orange-accent bg-orange-accent/5 border border-orange-accent/20 px-2.5 py-1 rounded-full uppercase tracking-wider whitespace-nowrap">
                       {item.year}
                     </span>
                   </div>
