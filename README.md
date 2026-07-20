@@ -9,6 +9,11 @@
 
   <h1>🚀 Yuvraj Singh | Interactive Developer Portfolio</h1>
   
+  <h3>
+    <a href="https://yuviii-portfolio.netlify.app/" target="_blank">View Live Demo</a> | 
+    <a href="https://github.com/yuvi4242" target="_blank">GitHub Profile</a>
+  </h3>
+
   <p>
     <b>A high-performance, interactive portfolio engineered to showcase computer science fundamentals, algorithm visualizations, and modern UI/UX design.</b>
   </p>
