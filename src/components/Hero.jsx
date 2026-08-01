@@ -92,7 +92,7 @@ export function Hero() {
               Explore Work <ArrowRight size={16} />
             </Button>
             <Button 
-              href="https://drive.google.com/file/d/1bGhiDzPv4wK7QvYv5fk1qiJzbeabte1D/view?usp=drivesdk"
+              href="https://drive.google.com/file/d/1VYXmDJADet-IKRUgqszOVNe71F0kXd8j/view?usp=drive_link"
               target="_blank"
               rel="noopener noreferrer"
               variant="secondary"
