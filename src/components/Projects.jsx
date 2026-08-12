@@ -8,7 +8,32 @@ import { usePrefersReducedMotion } from '../hooks/usePrefersReducedMotion'
 import { ExternalLink, X, ArrowRight, HelpCircle } from 'lucide-react'
 import { GithubIcon } from './ui/Icons'
 
+import vaultImg from '../assets/projects/vault.png'
+import regadgetImg from '../assets/projects/regadgets.png'
+import resumeBuilderImg from '../assets/projects/resumebuilder.png'
+import matiksImg from '../assets/projects/matiks.png'
+import greenCartImg from '../assets/projects/greencart.png'
+
 const projects = [
+  {
+    id: 'passwordui',
+    title: 'Vault - Password & Signup UI',
+    tagline: 'Interactive Account Signup & Password UI',
+    status: 'Verified',
+    shortDesc: 'A modern, motion-enhanced signup card and password UI featuring fluid micro-interactions, real-time input feedback, and sleek dark mode design.',
+    problem: 'Traditional signup cards often lack interactive feedback, visual polish, and engaging motion dynamics during user onboarding.',
+    solution: 'Designed and built a responsive signup and password UI card with smooth motion animations, dynamic state transitions, and real-time input feedback.',
+    features: [
+      'Interactive signup & password card with Framer Motion UI',
+      'Real-time input visual feedback and dynamic state handling',
+      'Sleek glassmorphism card layout with dark mode aesthetics',
+      'Fully responsive across mobile and desktop viewports'
+    ],
+    tech: ['React.js', 'Framer Motion', 'Tailwind CSS', 'JavaScript'],
+    live: 'https://passworduix.netlify.app/',
+    architecture: 'passwordui',
+    image: vaultImg
+  },
   {
     id: 'regadget',
     title: 'Re-Gadgets',
@@ -26,7 +51,8 @@ const projects = [
     tech: ['React.js', 'Node.js', 'Express.js', 'MongoDB'],
     github: 'https://github.com/yuvi4242/re-gadgets',
     live: 'https://re-gadgets.vercel.app/',
-    architecture: 'regadget'
+    architecture: 'regadget',
+    image: regadgetImg
   },
   {
     id: 'resumebuilder',
@@ -45,7 +71,8 @@ const projects = [
     tech: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'JWT', 'Resend API'],
     github: 'https://github.com/yuvi4242/resume-builder',
     live: 'https://ai-powered-resume-builder-wine.vercel.app/',
-    architecture: 'careercraft'
+    architecture: 'careercraft',
+    image: resumeBuilderImg
   },
   {
     id: 'matiks',
@@ -64,7 +91,8 @@ const projects = [
     tech: ['React Native', 'Expo', 'Reanimated 3', 'JavaScript'],
     github: 'https://github.com/Yuvi4242/Matiks_Task',
     live: 'https://drive.google.com/file/d/1ovDt_pdl3QIwhKEjhj6jDPsMkecUA5bI/view?usp=drivesdk',
-    architecture: 'pending'
+    architecture: 'pending',
+    image: matiksImg
   },
   {
     id: 'greencart',
@@ -83,11 +111,33 @@ const projects = [
     tech: ['React.js', 'Redux', 'Node.js', 'Express.js', 'MongoDB', 'Tailwind CSS'],
     github: 'https://github.com/9140ayush/GREENCART',
     live: 'https://greencart-six-pi.vercel.app/',
-    architecture: 'greencart'
+    architecture: 'greencart',
+    image: greenCartImg
   }
 ]
 
 function ArchitectureDiagram({ type }) {
+  if (type === 'passwordui') {
+    return (
+      <svg className="w-full max-w-lg mx-auto bg-surface-hover/50 border border-border-muted rounded-lg p-4 my-4" viewBox="0 0 400 200" fill="none" stroke="currentColor">
+        <rect x="20" y="80" width="90" height="40" rx="6" fill="currentColor" fillOpacity="0.05" stroke="#0d9488" strokeWidth="1.5" />
+        <text x="65" y="105" fill="#f6f6f7" fontSize="10" fontFamily="monospace" textAnchor="middle">React Card UI</text>
+        
+        <rect x="160" y="80" width="90" height="40" rx="6" fill="currentColor" fillOpacity="0.05" stroke="#0d9488" strokeWidth="1.5" />
+        <text x="205" y="105" fill="#f6f6f7" fontSize="10" fontFamily="monospace" textAnchor="middle">Framer Motion</text>
+
+        <rect x="300" y="30" width="80" height="40" rx="6" fill="currentColor" fillOpacity="0.05" stroke="#26292c" strokeWidth="1" />
+        <text x="340" y="55" fill="#a2a6aa" fontSize="10" fontFamily="monospace" textAnchor="middle">State Engine</text>
+
+        <rect x="300" y="130" width="80" height="40" rx="6" fill="currentColor" fillOpacity="0.05" stroke="#26292c" strokeWidth="1" />
+        <text x="340" y="155" fill="#a2a6aa" fontSize="10" fontFamily="monospace" textAnchor="middle">Netlify CDN</text>
+
+        <path d="M110 100 H160" stroke="#0d9488" strokeWidth="1.5" strokeDasharray="4" className="pulse-subtle" />
+        <path d="M250 100 L300 50" stroke="#a2a6aa" strokeWidth="1" strokeDasharray="3" />
+        <path d="M250 100 L300 150" stroke="#a2a6aa" strokeWidth="1" strokeDasharray="3" />
+      </svg>
+    )
+  }
   if (type === 'careercraft') {
     return (
       <svg className="w-full max-w-lg mx-auto bg-surface-hover/50 border border-border-muted rounded-lg p-4 my-4" viewBox="0 0 400 200" fill="none" stroke="currentColor">
@@ -186,49 +236,62 @@ export function Projects() {
               <Card 
                 key={project.id}
                 onClick={() => setSelectedProject(project)}
-                className={`animated-border flex flex-col h-full cursor-pointer ${isPlaceholder ? 'opacity-70 hover:opacity-90' : ''}`}
+                className={`animated-border flex flex-col h-full cursor-pointer !p-0 overflow-hidden group hover:border-orange-accent/40 transition-all duration-300 ${isPlaceholder ? 'opacity-70 hover:opacity-90' : ''}`}
               >
-                <div className="flex justify-between items-start mb-4">
-                  <span className={`font-mono text-[9px] tracking-wider font-semibold uppercase px-2 py-0.5 rounded border ${isPlaceholder ? 'text-muted border-border-muted bg-surface-hover' : 'text-orange-accent border-orange-accent/30 bg-orange-accent/5'}`}>
-                    {project.status}
-                  </span>
-                  {!isPlaceholder && (
-                    <div className="flex items-center gap-3">
-                      {project.live && (
-                        <a 
-                          href={project.live} 
-                          target="_blank" 
-                          rel="noopener noreferrer" 
-                          onClick={(e) => e.stopPropagation()}
-                          className="flex items-center gap-1.5 text-xs font-mono px-2 py-0.5 bg-orange-accent/10 text-orange-accent border border-orange-accent/20 rounded hover:bg-orange-accent/20 hover:border-orange-accent/40 transition-colors z-10"
-                        >
-                          <ExternalLink size={10} /> Live
-                        </a>
-                      )}
-                      <span className="text-xs font-mono text-muted flex items-center gap-1 group-hover:text-primary transition-colors">
-                        Details <ArrowRight size={12} />
-                      </span>
-                    </div>
-                  )}
+                {/* Project Preview Image */}
+                <div className="relative w-full aspect-[16/9] overflow-hidden bg-base border-b border-border-muted/50">
+                  <img 
+                    src={project.image} 
+                    alt={project.title} 
+                    className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500 ease-out" 
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-surface/90 via-transparent to-transparent opacity-60 group-hover:opacity-30 transition-opacity duration-300" />
                 </div>
 
-                <h3 className="text-xl font-bold text-primary mb-1">
-                  {project.title}
-                </h3>
-                <span className="font-mono text-xs text-secondary mb-3 block">
-                  {project.tagline}
-                </span>
-                
-                <p className="text-body text-xs leading-relaxed mb-6 flex-grow">
-                  {project.shortDesc}
-                </p>
-
-                <div className="flex flex-wrap gap-1.5 pt-4 border-t border-border-muted/50">
-                  {project.tech.map((t, idx) => (
-                    <span key={idx} className="font-mono text-[10px] text-muted bg-surface-hover px-2 py-0.5 rounded">
-                      {t}
+                {/* Card Content Details */}
+                <div className="p-6 flex flex-col flex-grow">
+                  <div className="flex justify-between items-center mb-3">
+                    <span className={`font-mono text-[9px] tracking-wider font-semibold uppercase px-2 py-0.5 rounded border ${isPlaceholder ? 'text-muted border-border-muted bg-surface-hover' : 'text-orange-accent border-orange-accent/30 bg-orange-accent/5'}`}>
+                      {project.status}
                     </span>
-                  ))}
+                    {!isPlaceholder && (
+                      <div className="flex items-center gap-3">
+                        {project.live && (
+                          <a 
+                            href={project.live} 
+                            target="_blank" 
+                            rel="noopener noreferrer" 
+                            onClick={(e) => e.stopPropagation()}
+                            className="flex items-center gap-1.5 text-xs font-mono px-2 py-0.5 bg-orange-accent/10 text-orange-accent border border-orange-accent/20 rounded hover:bg-orange-accent/20 hover:border-orange-accent/40 transition-colors z-10"
+                          >
+                            <ExternalLink size={10} /> Live
+                          </a>
+                        )}
+                        <span className="text-xs font-mono text-muted flex items-center gap-1 group-hover:text-primary transition-colors">
+                          Details <ArrowRight size={12} />
+                        </span>
+                      </div>
+                    )}
+                  </div>
+
+                  <h3 className="text-xl font-bold text-primary mb-1 group-hover:text-orange-accent transition-colors">
+                    {project.title}
+                  </h3>
+                  <span className="font-mono text-xs text-secondary mb-3 block">
+                    {project.tagline}
+                  </span>
+                  
+                  <p className="text-body text-xs leading-relaxed mb-6 flex-grow">
+                    {project.shortDesc}
+                  </p>
+
+                  <div className="flex flex-wrap gap-1.5 pt-4 border-t border-border-muted/50">
+                    {project.tech.map((t, idx) => (
+                      <span key={idx} className="font-mono text-[10px] text-muted bg-surface-hover px-2 py-0.5 rounded">
+                        {t}
+                      </span>
+                    ))}
+                  </div>
                 </div>
               </Card>
             )
@@ -266,6 +329,16 @@ export function Projects() {
                   >
                     <X size={16} />
                   </button>
+                </div>
+
+                {/* Project Image Banner in Drawer */}
+                <div className="relative w-full aspect-[16/9] rounded-xl overflow-hidden mb-6 border border-border-muted/60 bg-base shadow-md">
+                  <img 
+                    src={selectedProject.image} 
+                    alt={selectedProject.title} 
+                    className="w-full h-full object-cover" 
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-surface/60 via-transparent to-transparent" />
                 </div>
 
                 <h3 className="text-3xl font-bold text-primary mb-1">
@@ -344,3 +417,4 @@ export function Projects() {
     </section>
   )
 }
+
