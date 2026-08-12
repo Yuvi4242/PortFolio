@@ -38,6 +38,16 @@ This is not just a static resume—it is an **Engineering Sandbox**. Built with 
 - 📧 **Direct Contact System**: Integrated with EmailJS for seamless, serverless message delivery straight from the UI.
 - 📐 **Responsive & Accessible**: Meticulously styled with Tailwind CSS v4 to look perfect on ultrawide monitors, laptops, and mobile devices.
 
+## 📂 Featured Projects
+
+- ✈️ **[Airplane Mode · 3D Toggle](https://airplanetoggle.netlify.app/)**: An interactive 3D UI component with a realistic airplane takeoff animation sequence, custom camera physics, and WebGL rendering built in Three.js.
+- 🔐 **[Vault - Password & Signup UI](https://passworduix.netlify.app/)**: A modern, motion-enhanced signup card and password UI featuring fluid micro-interactions, real-time input feedback, and sleek dark mode design.
+- 🔧 **[Re-Gadgets](https://re-gadgets.vercel.app/)**: Full-stack electronics repair marketplace connecting users with service providers via real-time booking and repair tracking.
+- 📄 **[AI-Powered Resume Builder](https://ai-powered-resume-builder-wine.vercel.app/)**: Full-stack MERN platform for creating, managing, and improving resumes via AI-assisted workflow with Resend OTP verification.
+- 🎮 **[Matiks_Score](https://drive.google.com/file/d/1ovDt_pdl3QIwhKEjhj6jDPsMkecUA5bI/view?usp=drivesdk)**: Production-quality animated post-game result screen built using React Native and Reanimated 3 with spring dynamics.
+- 🛒 **[GreenCart](https://greencart-six-pi.vercel.app/)**: Full-stack grocery e-commerce platform with dynamic light/dark mode theming and responsive search engine.
+
+
 ## 💻 Tech Stack
 
 - **Framework**: React 19 + Vite

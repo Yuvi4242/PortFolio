@@ -13,8 +13,28 @@ import regadgetImg from '../assets/projects/regadgets.png'
 import resumeBuilderImg from '../assets/projects/resumebuilder.png'
 import matiksImg from '../assets/projects/matiks.png'
 import greenCartImg from '../assets/projects/greencart.png'
+import airplaneToggleImg from '../assets/projects/airplanetoggle.png'
 
 const projects = [
+  {
+    id: 'airplanetoggle',
+    title: 'Airplane Mode - 3D Toggle',
+    tagline: '3D Toggle Switch with Takeoff Dynamics',
+    status: 'Verified',
+    shortDesc: 'An interactive 3D UI component featuring a realistic airplane takeoff sequence, WebGL rendering, custom flight camera paths, and sound effects built in Three.js.',
+    problem: 'Standard web UI toggles are static and flat, missing opportunities for memorable, high-impact micro-interactions.',
+    solution: 'Engineered an immersive 3D toggle component with Three.js WebGL rendering, custom 3D mesh geometry, flight camera physics, and state-driven animations.',
+    features: [
+      'Interactive 3D airplane mode switch powered by Three.js & WebGL',
+      'Realistic takeoff & landing animation with synchronized flight camera path',
+      'Custom lighting, reflection maps, and dynamic shadow rendering',
+      'Responsive design with interactive state transitions and sound feedback'
+    ],
+    tech: ['Three.js', 'React.js', 'WebGL', 'Tailwind CSS', 'JavaScript'],
+    live: 'https://airplanetoggle.netlify.app/',
+    architecture: 'airplanetoggle',
+    image: airplaneToggleImg
+  },
   {
     id: 'passwordui',
     title: 'Vault - Password & Signup UI',
@@ -117,6 +137,27 @@ const projects = [
 ]
 
 function ArchitectureDiagram({ type }) {
+  if (type === 'airplanetoggle') {
+    return (
+      <svg className="w-full max-w-lg mx-auto bg-surface-hover/50 border border-border-muted rounded-lg p-4 my-4" viewBox="0 0 400 200" fill="none" stroke="currentColor">
+        <rect x="20" y="80" width="90" height="40" rx="6" fill="currentColor" fillOpacity="0.05" stroke="#0d9488" strokeWidth="1.5" />
+        <text x="65" y="105" fill="#f6f6f7" fontSize="10" fontFamily="monospace" textAnchor="middle">React Toggle UI</text>
+        
+        <rect x="160" y="80" width="90" height="40" rx="6" fill="currentColor" fillOpacity="0.05" stroke="#0d9488" strokeWidth="1.5" />
+        <text x="205" y="105" fill="#f6f6f7" fontSize="10" fontFamily="monospace" textAnchor="middle">Three.js Engine</text>
+
+        <rect x="300" y="30" width="80" height="40" rx="6" fill="currentColor" fillOpacity="0.05" stroke="#26292c" strokeWidth="1" />
+        <text x="340" y="55" fill="#a2a6aa" fontSize="10" fontFamily="monospace" textAnchor="middle">WebGL 3D Mesh</text>
+
+        <rect x="300" y="130" width="80" height="40" rx="6" fill="currentColor" fillOpacity="0.05" stroke="#26292c" strokeWidth="1" />
+        <text x="340" y="155" fill="#a2a6aa" fontSize="10" fontFamily="monospace" textAnchor="middle">Camera & Audio</text>
+
+        <path d="M110 100 H160" stroke="#0d9488" strokeWidth="1.5" strokeDasharray="4" className="pulse-subtle" />
+        <path d="M250 100 L300 50" stroke="#a2a6aa" strokeWidth="1" strokeDasharray="3" />
+        <path d="M250 100 L300 150" stroke="#a2a6aa" strokeWidth="1" strokeDasharray="3" />
+      </svg>
+    )
+  }
   if (type === 'passwordui') {
     return (
       <svg className="w-full max-w-lg mx-auto bg-surface-hover/50 border border-border-muted rounded-lg p-4 my-4" viewBox="0 0 400 200" fill="none" stroke="currentColor">
